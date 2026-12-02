@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-01T11:12:33.249954+00:00",
+  "generated": "2026-12-02T09:01:53.022988+00:00",
   "count": 30,
-  "failed": 0,
+  "failed": 1,
   "items": [
+    {
+      "title": "Mitä voimme oppia toisiltamme? Job shadowing -matka Etelä-Tiroliin",
+      "link": "https://lapinlahdenlahde.fi/artikkelit/mita-voimme-oppia-toisiltamme-job-shadowing-matka-etela-tiroliin/",
+      "iso": "2026-12-01T11:34:09+00:00",
+      "src": "Lapinlahden lähde"
+    },
     {
       "title": "Itsenäisyyspäivän uinti- ja laulutapahtuma 6.12.2026 klo 11 Saukonpaadenrannassa",
       "link": "https://kaupunginosat.fi/jatkasaari/itsenaisyyspaivan-uinti-ja-laulutapahtuma-jatkasaaressa-6-12-2026-klo-11-saukonpaadenrannassa/",
       "iso": "2026-11-30T13:50:03+00:00",
       "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "TE: Varo näitä piilokuluja uudisasunnon kanssa - Verkkouutiset",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTdXMmFJak1ISDc1azlhd2tvdk82MUtXc1p0X2l4WGo4dUN4dU0zSmlQQ1dhWndqU0VELWFFMDZNa183NkdZb21IeEJnTk5YR3ExNmJmMDJOZ1JwUC1lNFBWZzNIbUI3TTdkYmljRmpYNkp0OTFhSDlpZjhseHZUZjc2WQ?oc=5",
-      "iso": "2026-11-30T09:51:44+00:00",
-      "src": "Google News"
     },
     {
       "title": "Ideoita Tanskasta – videoblogi",
@@ -31,6 +31,12 @@
       "title": "Ruoholahden terveysaseman pyörittämistä jatketaan ulkoistettuna - Yle",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wSjctZHpwTWJzc0RDamROMmZwYjB3U0s4MjZRQ0VJaDhqOEx1Qy1nYzB2OFIxUWo1bFUzVXpSVTFtdw?oc=5",
       "iso": "2026-11-24T16:44:41+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
+      "iso": "2026-11-24T16:13:34+00:00",
       "src": "Google News"
     },
     {
@@ -154,8 +160,8 @@
       "src": "Lapinlahden lähde"
     },
     {
-      "title": "Helsinki | Pelastuslaitos etsi ihmistä vedestä Jätkäsaaressa: ketään ei löytynyt - HS.fi",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11V05HYnFMb0hJY0NOM1VBNXN5MUhSS29OLUJEUjRiZkpOTEFVM0Q5dDZ2WXk5UVhVVFQyejctWm1oQXVJWmZZMHl1VVlpUjdqOE96Vzd5Z3JmdWlwVUE?oc=5",
+      "title": "Iso operaatio Ruoholahdessa – ihmistä etsittiin merestä - Ilta-Sanomat",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tY3J4UE1JanNJLTNsOXNGVEZlQl91R0lCazY0QlNDSE1SYzZWOHViZGg2VEUxSWpsZEt0dWMzcHIxYzk0bm44dWtNVHdWa09fMUZXcHNva2VmU1lm?oc=5",
       "iso": "2026-11-10T08:00:00+00:00",
       "src": "Google News"
     },
@@ -176,12 +182,6 @@
       "link": "https://lapinlahdenlahde.fi/uutiset/tervetuloa-muuri-ihmisketjuun-lapinlahden-puolesta-14-11-2026/",
       "iso": "2026-11-08T13:13:37+00:00",
       "src": "Lapinlahden lähde"
-    },
-    {
-      "title": "Osallistu paikalliseen kirjoituskilpailuun",
-      "link": "https://www.ruoholahdensanomat.fi/osallistu-paikalliseen-kirjoituskilpailuun/",
-      "iso": "2026-11-08T06:03:33+00:00",
-      "src": "Jätkäsaari Ruoholahti"
     }
   ]
 }
