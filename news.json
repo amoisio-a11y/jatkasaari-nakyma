@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T07:24:08.925052+00:00",
+  "generated": "2026-12-04T16:14:31.415036+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -52,12 +52,6 @@
       "src": "Kaupunginosat.fi"
     },
     {
-      "title": "TE: Varo näitä piilokuluja uudisasunnon kanssa - Verkkouutiset",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTdXMmFJak1ISDc1azlhd2tvdk82MUtXc1p0X2l4WGo4dUN4dU0zSmlQQ1dhWndqU0VELWFFMDZNa183NkdZb21IeEJnTk5YR3ExNmJmMDJOZ1JwUC1lNFBWZzNIbUI3TTdkYmljRmpYNkp0OTFhSDlpZjhseHZUZjc2WQ?oc=5",
-      "iso": "2026-11-30T09:51:44+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Ideoita Tanskasta – videoblogi",
       "link": "https://kaupunginosat.fi/jatkasaari/ideoita-tanskasta-videoblogi/",
       "iso": "2026-11-28T14:05:23+00:00",
@@ -68,24 +62,6 @@
       "link": "https://www.ruoholahdensanomat.fi/paivakoti-ruoholahden-lastentalo-juhlii-30-vuotista-taivaltaan/",
       "iso": "2026-11-26T15:05:41+00:00",
       "src": "Jätkäsaari Ruoholahti"
-    },
-    {
-      "title": "Jätkäsaaren siltaremontti etenee – meripenkerettä puretaan vaiheittain - Helsingin kaupunki",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xeDM3UHh6bGFMNnBZXzVpX0FEZ2U1RjM4NnZaWFMzSEkwMkx3X1pzY3R3czZpV0R5SGJ4VHdnUDFMQ0ZqNkMxUF9HVWdzVUJfVlVuaWNVWVdZU01oS2VWVUgxYUktTkI4clRoVWo3QVVsVVpwWDRn?oc=5",
-      "iso": "2026-11-25T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "TE: Monet suomalaiset lähikauppiaat ovat miljonäärejä - Verkkouutiset",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFnbXZNQXNhaURSRko1dGV6VWFoWHIzejhlckNJNUVFR1ppUndVUnlTc2JsSkhqc3F0MFRoV1hnSUl1bFpKY2kxeExuMVR1VDZ3UzdUbXlYX3Z6a2xScldUSzZXZHRfaXNFdE5TREJCbzZqdnZPQXhVZDdhN1FNNEdHeG9GdkFmd2l3MQ?oc=5",
-      "iso": "2026-11-25T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
-      "iso": "2026-11-24T16:13:34+00:00",
-      "src": "Google News"
     },
     {
       "title": "Terveys | Terveysjätti saa todennäköisesti jatkaa terveysaseman pyörittämistä Helsingin Ruoholahdessa - HS.fi",
@@ -160,12 +136,6 @@
       "src": "Helsingin kaupunki"
     },
     {
-      "title": "Helsinki teetti pika-​arvion kiis­tel­lystä terveys­a­se­masta – hinta lähes 20 000 euroa - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Zm1RaWJfcW45cjktblZnel9MNW9vSllSSEFmc2k5Uk1valNYVnZZNldhbVdrVmo5UkQybWpIakJoQ1QweTZiZ2M2ZERqMjM2d1o0cEhsVVlyeVA1Ym5vag?oc=5",
-      "iso": "2026-11-17T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Jätkäsaari on hyvän tuulen saari, jossa parasta ovat merellisyys, puistot ja ihmiset",
       "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-on-hyvan-tuulen-saari-jossa-parasta-ovat-merellisyys-puistot-ja-ihmiset/",
       "iso": "2026-11-16T16:20:00+00:00",
@@ -182,6 +152,36 @@
       "link": "https://www.ruoholahdensanomat.fi/helen-miettii-ydinvoimaa-naapurustoon-infotilaisuuksia-marraskuussa/",
       "iso": "2026-11-13T11:15:42+00:00",
       "src": "Jätkäsaari Ruoholahti"
+    },
+    {
+      "title": "Jätkäsaari-seuran iltatapahtuma ja syyskokous",
+      "link": "https://www.ruoholahdensanomat.fi/jatkasaari-seuran-iltatapahtuma-ja-syyskokous/",
+      "iso": "2026-11-12T10:05:28+00:00",
+      "src": "Jätkäsaari Ruoholahti"
+    },
+    {
+      "title": "Osallistu Röörin asiakaskyselyyn ja voita!",
+      "link": "https://jatkasaarenroori.fi/2026/11/12/osallistu-roorin-asiakaskyselyyn-ja-voita-4/",
+      "iso": "2026-11-12T07:51:40+00:00",
+      "src": "Rööri"
+    },
+    {
+      "title": "Tervetuloa Jätkäsaari-seuran syyskokoukseen maanantaina 16.11.2026 klo 18",
+      "link": "https://kaupunginosat.fi/jatkasaari/tervetuloa-jatkasaari-seuran-syyskokoukseen-maanantaina-16-11-2026-klo-18/",
+      "iso": "2026-11-12T07:32:18+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Saukonpaadenrannan toimistorakennuksia koskevaan varaukseen ei ole vielä haettu jatkoaikaa",
+      "link": "https://kaupunginosat.fi/jatkasaari/saukonpaadenrannan-toimistorakennuksia-koskevaan-varaukseen-ei-ole-viela-haettu-jatkoaikaa/",
+      "iso": "2026-11-12T07:30:24+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Naapurustoglögit 2.12.2026 yli 65-vuotiaille",
+      "link": "https://kaupunginosat.fi/jatkasaari/naapurustoglogit-2-12-2026-yli-65-vuotiaille/",
+      "iso": "2026-11-11T09:16:00+00:00",
+      "src": "Kaupunginosat.fi"
     }
   ]
 }
