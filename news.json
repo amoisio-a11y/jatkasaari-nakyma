@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-05T04:36:29.240269+00:00",
+  "generated": "2026-12-05T13:46:35.515554+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Täällä yrittäjänä: Kodin sisustusta ja vaatteita",
+      "link": "https://www.ruoholahdensanomat.fi/taalla-yrittajana-kodin-sisustusta-ja-vaatteita/",
+      "iso": "2026-12-05T10:01:28+00:00",
+      "src": "Jätkäsaari Ruoholahti"
+    },
     {
       "title": "Joulunajan jätteiden lajittelu",
       "link": "https://jatkasaarenroori.fi/2026/12/03/joulunajan-jatteiden-lajittelu-4/",
@@ -176,12 +182,6 @@
       "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469674",
       "iso": "2026-11-16T13:51:10+00:00",
       "src": "Jätkäsaaren pysäköinti"
-    },
-    {
-      "title": "Helen miettii ydinvoimaa naapurustoon – infotilaisuuksia marraskuussa",
-      "link": "https://www.ruoholahdensanomat.fi/helen-miettii-ydinvoimaa-naapurustoon-infotilaisuuksia-marraskuussa/",
-      "iso": "2026-11-13T11:15:42+00:00",
-      "src": "Jätkäsaari Ruoholahti"
     }
   ]
 }
