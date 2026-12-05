@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:46:35.515554+00:00",
+  "generated": "2026-12-05T21:42:15.319439+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -82,15 +82,9 @@
       "src": "Google News"
     },
     {
-      "title": "TE: Monet suomalaiset lähikauppiaat ovat miljonäärejä - Verkkouutiset",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFnbXZNQXNhaURSRko1dGV6VWFoWHIzejhlckNJNUVFR1ppUndVUnlTc2JsSkhqc3F0MFRoV1hnSUl1bFpKY2kxeExuMVR1VDZ3UzdUbXlYX3Z6a2xScldUSzZXZHRfaXNFdE5TREJCbzZqdnZPQXhVZDdhN1FNNEdHeG9GdkFmd2l3MQ?oc=5",
-      "iso": "2026-11-25T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
-      "iso": "2026-11-24T16:13:34+00:00",
+      "iso": "2026-11-25T08:00:00+00:00",
       "src": "Google News"
     },
     {
@@ -182,6 +176,12 @@
       "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469674",
       "iso": "2026-11-16T13:51:10+00:00",
       "src": "Jätkäsaaren pysäköinti"
+    },
+    {
+      "title": "Helen miettii ydinvoimaa naapurustoon – infotilaisuuksia marraskuussa",
+      "link": "https://www.ruoholahdensanomat.fi/helen-miettii-ydinvoimaa-naapurustoon-infotilaisuuksia-marraskuussa/",
+      "iso": "2026-11-13T11:15:42+00:00",
+      "src": "Jätkäsaari Ruoholahti"
     }
   ]
 }
