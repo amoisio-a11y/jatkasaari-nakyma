@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-06T02:46:42.752121+00:00",
+  "generated": "2026-12-06T11:22:49.627136+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Jätkäsaaren uimareiden hyinen Finlandia-hymni",
+      "link": "https://www.ruoholahdensanomat.fi/jatkasaaren-uimareiden-hyinen-finlandia-hymni/",
+      "iso": "2026-12-06T10:42:55+00:00",
+      "src": "Jätkäsaari Ruoholahti"
+    },
     {
       "title": "Täällä yrittäjänä: Kodin sisustusta ja vaatteita",
       "link": "https://www.ruoholahdensanomat.fi/taalla-yrittajana-kodin-sisustusta-ja-vaatteita/",
@@ -176,12 +182,6 @@
       "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469674",
       "iso": "2026-11-16T13:51:10+00:00",
       "src": "Jätkäsaaren pysäköinti"
-    },
-    {
-      "title": "Helen miettii ydinvoimaa naapurustoon – infotilaisuuksia marraskuussa",
-      "link": "https://www.ruoholahdensanomat.fi/helen-miettii-ydinvoimaa-naapurustoon-infotilaisuuksia-marraskuussa/",
-      "iso": "2026-11-13T11:15:42+00:00",
-      "src": "Jätkäsaari Ruoholahti"
     }
   ]
 }
