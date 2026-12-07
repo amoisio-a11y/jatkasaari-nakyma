@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-07T10:13:47.263544+00:00",
+  "generated": "2026-12-07T23:51:06.151571+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Vertaismarttojen yhteinen ideapaja Jätkäsaaressa – Martoille - Martat",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUpDMmM1aGxRSzU1cXUySkh6VnlmeVJzODFPQnM5NW12MHlrc3IweXdjZ0NVMjA2R0ZiUFNJNFZmOTNfLTJKc2tRNk5RazdBc1pJcjV5djlMdGwzNjkyNmg5U3VqaWkyX3I1NXBlMFU2ci1RaWwtNkxOdlBwWTZvQ2kwY0Q3WEE4R09LcU5odnNUU0pGbGM4cGU2QWQ0OU9IRnc?oc=5",
+      "iso": "2026-12-07T18:15:31+00:00",
+      "src": "Google News"
+    },
     {
       "title": "Yllättävä tilanne asuntokaupassa – tällaiseen asuntoon vaihtava voi nyt hyötyä - Verkkouutiset",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnNJOE82N1ZpOC0xSldMQUVPNWtnUEtraWV2N2lMLVJpSXp3X2N2ZEhSVkFQczlrMWZpZjFhb2JtR3Z2YU54Uml2THR2OVk3Q1FBZWFySkVoRFh4NjUxUnRrSXZxN0trUHZDT1hnRHRJUmRQdGxvTERkRmhtZjU5dmNDQmxPZmd0aXBLVnBieFVWMm9OWUVSM0V3OHdEeTdPa2h5UjhubkxPLVlH?oc=5",
@@ -44,6 +50,12 @@
       "link": "https://korttelikeskusruohis.fi/joulukuusi-myynti-ruohiksessa/",
       "iso": "2026-12-03T08:21:00+00:00",
       "src": "Korttelikeskus Ruohis"
+    },
+    {
+      "title": "AL: Tällaisen uudiskohteen asunnot viedään käsistä - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0s3U2tESHFHcmpMQXpNVmt2MUdySzlxczlINTYwTEE4VlhvaFNxQ3AxQjhOMV9BZGhWU2NYaEY4M3RRTjZpX2puV2J5UHVDaHRIeXlMMjZRcEZFQTZFSUxNR25OeFdlY0RlWjJaaXRVVEFCeEVlQnlqdWFQcjVHc2otNENndGpf?oc=5",
+      "iso": "2026-12-03T06:15:19+00:00",
+      "src": "Google News"
     },
     {
       "title": "Tässä oli ennen suojatie – Selkämerenkatu puhuttaa",
@@ -170,18 +182,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Zm1RaWJfcW45cjktblZnel9MNW9vSllSSEFmc2k5Uk1valNYVnZZNldhbVdrVmo5UkQybWpIakJoQ1QweTZiZ2M2ZERqMjM2d1o0cEhsVVlyeVA1Ym5vag?oc=5",
       "iso": "2026-11-17T08:00:00+00:00",
       "src": "Google News"
-    },
-    {
-      "title": "Jätkäsaari on hyvän tuulen saari, jossa parasta ovat merellisyys, puistot ja ihmiset",
-      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-on-hyvan-tuulen-saari-jossa-parasta-ovat-merellisyys-puistot-ja-ihmiset/",
-      "iso": "2026-11-16T16:20:00+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Jätkäsaaren Pysäköinnin asiakastiedote",
-      "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469674",
-      "iso": "2026-11-16T13:51:10+00:00",
-      "src": "Jätkäsaaren pysäköinti"
     }
   ]
 }
