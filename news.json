@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T23:51:06.151571+00:00",
+  "generated": "2026-12-08T09:47:29.675704+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -14,6 +14,12 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnNJOE82N1ZpOC0xSldMQUVPNWtnUEtraWV2N2lMLVJpSXp3X2N2ZEhSVkFQczlrMWZpZjFhb2JtR3Z2YU54Uml2THR2OVk3Q1FBZWFySkVoRFh4NjUxUnRrSXZxN0trUHZDT1hnRHRJUmRQdGxvTERkRmhtZjU5dmNDQmxPZmd0aXBLVnBieFVWMm9OWUVSM0V3OHdEeTdPa2h5UjhubkxPLVlH?oc=5",
       "iso": "2026-12-07T08:38:25+00:00",
       "src": "Google News"
+    },
+    {
+      "title": "Joulu tulee, tule sinä konserttiin!",
+      "link": "https://www.konservatorio.fi/uutiset/joulu-tulee-tule-sina-konserttiin/",
+      "iso": "2026-12-07T06:00:00+00:00",
+      "src": "Helsingin konservatorio"
     },
     {
       "title": "Jätkäsaaren uimareiden hyinen Finlandia-hymni",
@@ -176,12 +182,6 @@
       "link": "https://www.hel.fi/fi/uutiset/lapinlahden-tulevien-ratkaisujen-valmistelu-jatkuu-vuoropuhelussa-alueen-toimijoiden-kanssa",
       "iso": "2026-11-17T12:00:11+00:00",
       "src": "Helsingin kaupunki"
-    },
-    {
-      "title": "Helsinki teetti pika-​arvion kiis­tel­lystä terveys­a­se­masta – hinta lähes 20 000 euroa - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Zm1RaWJfcW45cjktblZnel9MNW9vSllSSEFmc2k5Uk1valNYVnZZNldhbVdrVmo5UkQybWpIakJoQ1QweTZiZ2M2ZERqMjM2d1o0cEhsVVlyeVA1Ym5vag?oc=5",
-      "iso": "2026-11-17T08:00:00+00:00",
-      "src": "Google News"
     }
   ]
 }
