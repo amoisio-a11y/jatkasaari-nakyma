@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-09T06:11:45.901369+00:00",
+  "generated": "2026-12-09T20:59:00.706846+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Satu Pihlaja: Olemme liikaa tunteiden vietävissä?",
+      "link": "https://lapinlahdenlahde.fi/artikkelit/satu-pihlaja-olemme-liikaa-tunteiden-vietavissa/",
+      "iso": "2026-12-09T11:15:36+00:00",
+      "src": "Lapinlahden lähde"
+    },
     {
       "title": "Kustannus­yhtiö Sanatakomolta kirjalahjoitus Jätkäsaaren ja Ruoholahden yläkoululaisille",
       "link": "https://www.ruoholahdensanomat.fi/kustannusyhtio-sanatakomolta-kirjalahjoitus-jatkasaaren-ja-ruoholahden-ylakoululaisille/",
@@ -90,7 +96,7 @@
     {
       "title": "TE: Varo näitä piilokuluja uudisasunnon kanssa - Verkkouutiset",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTdXMmFJak1ISDc1azlhd2tvdk82MUtXc1p0X2l4WGo4dUN4dU0zSmlQQ1dhWndqU0VELWFFMDZNa183NkdZb21IeEJnTk5YR3ExNmJmMDJOZ1JwUC1lNFBWZzNIbUI3TTdkYmljRmpYNkp0OTFhSDlpZjhseHZUZjc2WQ?oc=5",
-      "iso": "2026-11-30T09:51:44+00:00",
+      "iso": "2026-11-30T08:00:00+00:00",
       "src": "Google News"
     },
     {
@@ -126,6 +132,12 @@
     {
       "title": "Terveys | Terveysjätti saa todennäköisesti jatkaa terveysaseman pyörittämistä Helsingin Ruoholahdessa - HS.fi",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZGd2bXlMMU5hbGxZaU9mV3FsNmxQa1VVV21VaXJjZVlaZjRLY1BqT2RvSkhuZFoyajlFQ05PbWR2ME50Y1FvOFlySl9ZY1lFbmY3M0xPVnBRenpSVEE?oc=5",
+      "iso": "2026-11-24T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Nopea hoitoonpääsy, korkea asiakastyytyväisyys ja hyödyt kaupungin omien terveyspalvelujen kehittämisen kannalta ratkaisivat vihreiden kannan Ruoholahden terveysasemasta - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVGMxOE1HYllUd3V4dC05TkRzRU1SRjNZcXN3X1hETVk3SWZrYzRfbnFFTF9SNUs3SXFMSjF5RGFrR2tyeDh1OFVrX0kzUWhmeWpkM2JjdEhKLUxzbE5WSjQxdnN0TjhqVnMtQ0tUcG5xZkZmS0pqaVM4aFVTZFdsZE1sTU9rNTJtRkdGbWVyRDJCNm8yR2J3QjVEdVFCU3M3Y01VamhBalMzVExNczVmbi04Y0plVWVXLWlZQXl0ZVRDWWs5cUMwczc2SzNKMi13Y2JpdGNJclBQOW9hSEdyOXUtbWJ3b1JSVU90cDE1RkRPdkNyalh1N0ZBM3hPcC1lSjl5R0JrZjkzMzN2b3ZYTDZ4NFBBR3I4UTAxS3JlMjdKcy1WaEVuNG1TMTRLNy1fSlZYMkIzdVVTaUYxWS1ST0JYd1VQOFFhTERKLTAxM1l5TzR2V0dSXw?oc=5",
       "iso": "2026-11-24T08:00:00+00:00",
       "src": "Google News"
     },
@@ -169,18 +181,6 @@
       "title": "Jätkäsaari-seuran syyskokouksen päätöksiä",
       "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-seuran-syyskokouksen-paatoksia/",
       "iso": "2026-11-18T17:42:58+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Jätkäsaari-seuran hallitus 2027",
-      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-seuran-hallitus-2027/",
-      "iso": "2026-11-18T07:41:24+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Näin Länsisatama uudistuu lähitulevaisuudessa",
-      "link": "https://kaupunginosat.fi/jatkasaari/nain-lansisatama-uudistuu-lahitulevaisuudessa/",
-      "iso": "2026-11-17T14:23:37+00:00",
       "src": "Kaupunginosat.fi"
     }
   ]
