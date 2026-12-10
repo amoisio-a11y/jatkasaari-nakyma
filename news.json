@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T20:59:00.706846+00:00",
+  "generated": "2026-12-10T09:20:11.457521+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -124,6 +124,12 @@
       "src": "Google News"
     },
     {
+      "title": "”Järki ja kaupunkilaisten etu voittivat” – terveysasemakiistalle piste - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xOX29rTHYyM1Vxb1p6dEI2dTJHX2ZsckY0ZDc0cC0xQVVnTi1QSXJycGsyQ0VBVUVIT1RZV1N6QnVYci0tQ1o2aE5QdkRCeVgzS04zYl9TeEZOcGRFakN1V0ZhRVZHOGc4T0ZfM3NBa2NhRlJUUkhUaVU4OUZDQnl2bUZNV1lBeUhKZ3hrb0Qwcmx3NUczbjE2cHZUYmc?oc=5",
+      "iso": "2026-11-24T16:37:12+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Ruoholahden terveysaseman pyörittämistä jatketaan ulkoistettuna - Yle",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wSjctZHpwTWJzc0RDamROMmZwYjB3U0s4MjZRQ0VJaDhqOEx1Qy1nYzB2OFIxUWo1bFUzVXpSVTFtdw?oc=5",
       "iso": "2026-11-24T08:00:00+00:00",
@@ -176,12 +182,6 @@
       "link": "https://lapinlahdenlahde.fi/ihmisia-lahteella/ihmisia-lahteella-pekka-jarvilehto/",
       "iso": "2026-11-19T09:24:28+00:00",
       "src": "Lapinlahden lähde"
-    },
-    {
-      "title": "Jätkäsaari-seuran syyskokouksen päätöksiä",
-      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-seuran-syyskokouksen-paatoksia/",
-      "iso": "2026-11-18T17:42:58+00:00",
-      "src": "Kaupunginosat.fi"
     }
   ]
 }
