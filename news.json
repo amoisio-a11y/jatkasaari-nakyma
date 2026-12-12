@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T18:59:42.803493+00:00",
+  "generated": "2026-12-12T10:03:42.879340+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -8,6 +8,12 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5ZVFObkEyN1pibXR4aFUxY1FVTUNPdmkwbUpJZ1MtWDlROTAyeHJwM2tqY25EYnpYdGx5eXNidU5xRThHMDVyTFpacGtrZjBrSzdsRU1WbGh6Q1Bkc3c?oc=5",
       "iso": "2026-12-11T10:43:09+00:00",
       "src": "Google News"
+    },
+    {
+      "title": "Tupakantumppeja, karkkipapereita ja kummallisia löytöjä – Tarja ja Paula siivoavat Jätkäsaaren katuja",
+      "link": "https://www.hel.fi/fi/uutiset/tupakantumppeja-karkkipapereita-ja-kummallisia-loytoja-tarja-ja-paula-siivoavat-jatkasaaren-katuja",
+      "iso": "2026-12-11T08:00:44+00:00",
+      "src": "Helsingin kaupunki"
     },
     {
       "title": "Tupakantumppeja, karkkipapereita ja kummallisia löytöjä – Tarja ja Paula siivoavat Jätkäsaaren katuja - Helsingin kaupunki",
@@ -142,12 +148,6 @@
       "src": "Google News"
     },
     {
-      "title": "Terveys | Terveysjätti saa todennäköisesti jatkaa terveysaseman pyörittämistä Helsingin Ruoholahdessa - HS.fi",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZGd2bXlMMU5hbGxZaU9mV3FsNmxQa1VVV21VaXJjZVlaZjRLY1BqT2RvSkhuZFoyajlFQ05PbWR2ME50Y1FvOFlySl9ZY1lFbmY3M0xPVnBRenpSVEE?oc=5",
-      "iso": "2026-11-24T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Ruoholahden terveysaseman pyörittämistä jatketaan ulkoistettuna - Yle",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wSjctZHpwTWJzc0RDamROMmZwYjB3U0s4MjZRQ0VJaDhqOEx1Qy1nYzB2OFIxUWo1bFUzVXpSVTFtdw?oc=5",
       "iso": "2026-11-24T08:00:00+00:00",
@@ -156,6 +156,12 @@
     {
       "title": "Nopea hoitoonpääsy, korkea asiakastyytyväisyys ja hyödyt kaupungin omien terveyspalvelujen kehittämisen kannalta ratkaisivat vihreiden kannan Ruoholahden terveysasemasta - STT Info",
       "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVGMxOE1HYllUd3V4dC05TkRzRU1SRjNZcXN3X1hETVk3SWZrYzRfbnFFTF9SNUs3SXFMSjF5RGFrR2tyeDh1OFVrX0kzUWhmeWpkM2JjdEhKLUxzbE5WSjQxdnN0TjhqVnMtQ0tUcG5xZkZmS0pqaVM4aFVTZFdsZE1sTU9rNTJtRkdGbWVyRDJCNm8yR2J3QjVEdVFCU3M3Y01VamhBalMzVExNczVmbi04Y0plVWVXLWlZQXl0ZVRDWWs5cUMwczc2SzNKMi13Y2JpdGNJclBQOW9hSEdyOXUtbWJ3b1JSVU90cDE1RkRPdkNyalh1N0ZBM3hPcC1lSjl5R0JrZjkzMzN2b3ZYTDZ4NFBBR3I4UTAxS3JlMjdKcy1WaEVuNG1TMTRLNy1fSlZYMkIzdVVTaUYxWS1ST0JYd1VQOFFhTERKLTAxM1l5TzR2V0dSXw?oc=5",
+      "iso": "2026-11-24T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Terveys | Terveysjätti saa todennäköisesti jatkaa terveysaseman pyörittämistä Helsingin Ruoholahdessa - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZGd2bXlMMU5hbGxZaU9mV3FsNmxQa1VVV21VaXJjZVlaZjRLY1BqT2RvSkhuZFoyajlFQ05PbWR2ME50Y1FvOFlySl9ZY1lFbmY3M0xPVnBRenpSVEE?oc=5",
       "iso": "2026-11-24T08:00:00+00:00",
       "src": "Google News"
     },
@@ -176,12 +182,6 @@
       "link": "https://lapinlahdenlahde.fi/ihmisia-lahteella/ihmisia-lahteella-niina-into/",
       "iso": "2026-11-21T14:36:48+00:00",
       "src": "Lapinlahden lähde"
-    },
-    {
-      "title": "Pubivisa täyttää lähibaarin",
-      "link": "https://www.ruoholahdensanomat.fi/pubivisa-tayttaa-lahibaarin/",
-      "iso": "2026-11-21T07:01:00+00:00",
-      "src": "Jätkäsaari Ruoholahti"
     }
   ]
 }
