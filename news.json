@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T20:53:52.014503+00:00",
+  "generated": "2026-12-16T09:25:17.215232+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -38,12 +38,6 @@
       "link": "https://www.hel.fi/fi/uutiset/tupakantumppeja-karkkipapereita-ja-kummallisia-loytoja-tarja-ja-paula-siivoavat-jatkasaaren-katuja",
       "iso": "2026-12-11T08:00:44+00:00",
       "src": "Helsingin kaupunki"
-    },
-    {
-      "title": "Tupakantumppeja, karkkipapereita ja kummallisia löytöjä – Tarja ja Paula siivoavat Jätkäsaaren katuja - Helsingin kaupunki",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMmxWMHoxZHdZZjIxdGpkM3IxRWNnX2FkdU5idmgtSXJrNFg0b2lxVkpPemdWWmZydnNkNmNjdzFqenAxWUFwdUJDS0ZpUF9fLUxvaGdzbVBnLS00ZHpGN3U0eVZIbFVaOVd1M1FkbzMxTDhOenJCMjBlTWZOZlBHQnhieHNCbThaTXJncGpzT3hUZjV0TUR2UjZVb0xZbmZYeXlLaU81bnFGWmtaS3RlSHotNGlhOTRFbDJfaWpycnhDUkRsNnFV?oc=5",
-      "iso": "2026-12-11T08:00:44+00:00",
-      "src": "Google News"
     },
     {
       "title": "Ministeri Wille Rydman ehdottaa Pro Lapinlahti mielenterveysseura ry:n kohtaavalle mielenterveystyölle 0 € avustusta",
@@ -160,14 +154,14 @@
       "src": "Google News"
     },
     {
-      "title": "Terveysaseman ulkoistamiselle jatkoa Helsingissä - Lääkärilehti",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0lSYXl3N1p2dlpmbTlfMGtVNjRjRWFBbG5zbWNRVzlpdVZGeXA4WDlTTVVQbkFRa2NFOFJCS2JqQjJJcDJQR3pMMWV0am12c0hMZWVHM3FSRV9oS19Sb245SG1admxtbjRoQm5NcElsUEYzeDBzQUxneU4zVW0xdkJ4eEtsME01T1FfOFRjOEgtUWFZcER0TnJKXzlYT0FqRU5qaGh3RUxZNGJnTXg0NDZpcHVqa04xSU52eVAyc0E?oc=5",
+      "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
       "iso": "2026-11-25T08:00:00+00:00",
       "src": "Google News"
     },
     {
-      "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
+      "title": "Terveysaseman ulkoistamiselle jatkoa Helsingissä - Lääkärilehti",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0lSYXl3N1p2dlpmbTlfMGtVNjRjRWFBbG5zbWNRVzlpdVZGeXA4WDlTTVVQbkFRa2NFOFJCS2JqQjJJcDJQR3pMMWV0am12c0hMZWVHM3FSRV9oS19Sb245SG1admxtbjRoQm5NcElsUEYzeDBzQUxneU4zVW0xdkJ4eEtsME01T1FfOFRjOEgtUWFZcER0TnJKXzlYT0FqRU5qaGh3RUxZNGJnTXg0NDZpcHVqa04xSU52eVAyc0E?oc=5",
       "iso": "2026-11-25T08:00:00+00:00",
       "src": "Google News"
     },
@@ -180,6 +174,12 @@
     {
       "title": "Nopea hoitoonpääsy, korkea asiakastyytyväisyys ja hyödyt kaupungin omien terveyspalvelujen kehittämisen kannalta ratkaisivat vihreiden kannan Ruoholahden terveysasemasta - STT Info",
       "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVGMxOE1HYllUd3V4dC05TkRzRU1SRjNZcXN3X1hETVk3SWZrYzRfbnFFTF9SNUs3SXFMSjF5RGFrR2tyeDh1OFVrX0kzUWhmeWpkM2JjdEhKLUxzbE5WSjQxdnN0TjhqVnMtQ0tUcG5xZkZmS0pqaVM4aFVTZFdsZE1sTU9rNTJtRkdGbWVyRDJCNm8yR2J3QjVEdVFCU3M3Y01VamhBalMzVExNczVmbi04Y0plVWVXLWlZQXl0ZVRDWWs5cUMwczc2SzNKMi13Y2JpdGNJclBQOW9hSEdyOXUtbWJ3b1JSVU90cDE1RkRPdkNyalh1N0ZBM3hPcC1lSjl5R0JrZjkzMzN2b3ZYTDZ4NFBBR3I4UTAxS3JlMjdKcy1WaEVuNG1TMTRLNy1fSlZYMkIzdVVTaUYxWS1ST0JYd1VQOFFhTERKLTAxM1l5TzR2V0dSXw?oc=5",
+      "iso": "2026-11-24T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Terveys | Terveysjätti saa todennäköisesti jatkaa terveysaseman pyörittämistä Helsingin Ruoholahdessa - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZGd2bXlMMU5hbGxZaU9mV3FsNmxQa1VVV21VaXJjZVlaZjRLY1BqT2RvSkhuZFoyajlFQ05PbWR2ME50Y1FvOFlySl9ZY1lFbmY3M0xPVnBRenpSVEE?oc=5",
       "iso": "2026-11-24T08:00:00+00:00",
       "src": "Google News"
     }
