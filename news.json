@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T07:17:04.997631+00:00",
+  "generated": "2026-12-17T14:31:20.122757+00:00",
   "count": 30,
-  "failed": 0,
+  "failed": 1,
   "items": [
     {
       "title": "Alueen suosituimpia annoksia: Pho-keitto ja Big Mac",
@@ -80,12 +80,6 @@
       "link": "https://www.ruoholahdensanomat.fi/kustannusyhtio-sanatakomolta-kirjalahjoitus-jatkasaaren-ja-ruoholahden-ylakoululaisille/",
       "iso": "2026-12-09T03:33:44+00:00",
       "src": "Jätkäsaari Ruoholahti"
-    },
-    {
-      "title": "Vertaismarttojen yhteinen ideapaja Jätkäsaaressa – Martoille - Martat",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUpDMmM1aGxRSzU1cXUySkh6VnlmeVJzODFPQnM5NW12MHlrc3IweXdjZ0NVMjA2R0ZiUFNJNFZmOTNfLTJKc2tRNk5RazdBc1pJcjV5djlMdGwzNjkyNmg5U3VqaWkyX3I1NXBlMFU2ci1RaWwtNkxOdlBwWTZvQ2kwY0Q3WEE4R09LcU5odnNUU0pGbGM4cGU2QWQ0OU9IRnc?oc=5",
-      "iso": "2026-12-07T18:15:31+00:00",
-      "src": "Google News"
     },
     {
       "title": "Yllättävä tilanne asuntokaupassa – tällaiseen asuntoon vaihtava voi nyt hyötyä - Verkkouutiset",
@@ -172,16 +166,22 @@
       "src": "Jätkäsaari Ruoholahti"
     },
     {
-      "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
-      "iso": "2026-11-25T08:00:00+00:00",
-      "src": "Google News"
+      "title": "Pääkonttorista neuvotellaan suljettujen ovien takana: Lapinlahden alue ansaitsee avointa yhteissuunnittelua",
+      "link": "https://lapinlahdenlahde.fi/uutiset/paakonttorista-neuvotellaan-suljettujen-ovien-takana-lapinlahden-alue-ansaitsee-avointa-yhteissuunnittelua/",
+      "iso": "2026-11-22T12:20:48+00:00",
+      "src": "Lapinlahden lähde"
     },
     {
-      "title": "Terveysaseman ulkoistamiselle jatkoa Helsingissä - Lääkärilehti",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0lSYXl3N1p2dlpmbTlfMGtVNjRjRWFBbG5zbWNRVzlpdVZGeXA4WDlTTVVQbkFRa2NFOFJCS2JqQjJJcDJQR3pMMWV0am12c0hMZWVHM3FSRV9oS19Sb245SG1admxtbjRoQm5NcElsUEYzeDBzQUxneU4zVW0xdkJ4eEtsME01T1FfOFRjOEgtUWFZcER0TnJKXzlYT0FqRU5qaGh3RUxZNGJnTXg0NDZpcHVqa04xSU52eVAyc0E?oc=5",
-      "iso": "2026-11-25T08:00:00+00:00",
-      "src": "Google News"
+      "title": "Ihmisiä Lähteellä: Niina Into",
+      "link": "https://lapinlahdenlahde.fi/ihmisia-lahteella/ihmisia-lahteella-niina-into/",
+      "iso": "2026-11-21T14:36:48+00:00",
+      "src": "Lapinlahden lähde"
+    },
+    {
+      "title": "Pubivisa täyttää lähibaarin",
+      "link": "https://www.ruoholahdensanomat.fi/pubivisa-tayttaa-lahibaarin/",
+      "iso": "2026-11-21T07:01:00+00:00",
+      "src": "Jätkäsaari Ruoholahti"
     }
   ]
 }
