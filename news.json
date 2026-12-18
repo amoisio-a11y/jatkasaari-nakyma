@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T01:58:11.775128+00:00",
+  "generated": "2026-12-18T07:54:49.282518+00:00",
   "count": 30,
   "failed": 2,
   "items": [
@@ -7,12 +7,6 @@
       "title": "Näin SDP:n puolustusvero osuisi keskituloiseen lapsiperheeseen - Verkkouutiset",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFcwVlppNWVPbnpmdGVHWkFxaXFnTWJxaUNNUVo0X21TbXh3UzNFNnBtMnhPMjlfUS1CTXhmQUR2YUh6OUdkZTBXWmJEd01Zdm1FS1VkZnFSek1od2VHMlYxb0gtQXRudm9saHF5SmhMS1BrUmlWcnpuZlpfZjM5LXJyVVA2VkhuX1Fpd2kwOVBoRlg2ckxMWg?oc=5",
       "iso": "2026-12-17T09:02:07+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "Jätkäsaaren vaativa siltaremontti venyy – tämä on uusi aikataulu - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pN01Nbm9yeEZWYS1PeUk5RjVwLVEwb3RRVGhMWU9mRDcwZU1HVk5pOFFkeUNxdFVEVV9RUUhoUnQzQW1Gcm1jXzJ2WE1wTVdLd3hZOG1qVjdrRVhscDBVMHR3?oc=5",
-      "iso": "2026-12-16T14:00:00+00:00",
       "src": "Google News"
     },
     {
@@ -182,6 +176,12 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UFhnLTJpQW9Sb1lZcWwxdXpMTjFZNXFmTUtQRUFvb193bWRHaXpuLTh3R3dVNU92Umdaa0RYYVRZcHRjWkxYY0NyNHpyUUdTSDNSdG8ydkszN0NXU2ktVFdDbGZuRTNHZFJOZWIxcHdTYXduTGpvLTA2VQ?oc=5",
       "iso": "2026-11-19T08:00:00+00:00",
       "src": "Google News"
+    },
+    {
+      "title": "Jätkäsaari-seuran syyskokouksen päätöksiä",
+      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-seuran-syyskokouksen-paatoksia/",
+      "iso": "2026-11-18T17:42:58+00:00",
+      "src": "Kaupunginosat.fi"
     }
   ]
 }
