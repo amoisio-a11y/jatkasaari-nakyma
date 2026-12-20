@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T07:12:00.620534Z",
+  "generated": "2026-12-20T13:14:28.069894Z",
   "arrivals": [
     {
       "name": "MyStar",
@@ -9,12 +9,12 @@
     {
       "name": "Megastar",
       "agent": "Tallink Silja Oy",
-      "arrTime": "2026-12-20T10:30:00Z"
+      "arrTime": "2026-12-20T10:32:00Z"
     },
     {
       "name": "Finlandia",
       "agent": "Eckerö Line Ab Oy",
-      "arrTime": "2026-12-20T12:15:00Z"
+      "arrTime": "2026-12-20T12:21:00Z"
     },
     {
       "name": "MyStar",
