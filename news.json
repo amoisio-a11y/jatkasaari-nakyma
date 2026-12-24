@@ -1,14 +1,8 @@
 {
-  "generated": "2026-12-23T22:15:26.603848+00:00",
+  "generated": "2026-12-24T02:42:52.364986+00:00",
   "count": 30,
   "failed": 0,
   "items": [
-    {
-      "title": "Ruoholahden korkein talo menee remonttiin - Rakennuslehti",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbFdSR09xS0p1R2ZWWnptbHRsSmpyN0RRalhnWE9uSkxhSjJLYXQ1bWhHNnlKS3JoX2dZUkNHeHRxSkY2RnE4cm1QYm9XZk5MMFNweXp6LV9Kb1Z2SVRad3pvNmVlSTBTcGptOXFDM184d1IyaFI1ZmU3QzktalNFdll5d3RtUQ?oc=5",
-      "iso": "2026-12-21T11:30:19+00:00",
-      "src": "Google News"
-    },
     {
       "title": "Ruoholahden korkein rakennus remonttiin - Helsingin Uutiset",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTGlPekpZUF8xVGY0YlZ5eUlGbGlxdTg4T09hclpxd3ZiUlcyV1dwY3NhRGQ3TUhQcERJR0ZadTl1RENQa2doclYtZExfbldfNFlSektEQkFyamFGOGJtbVRn?oc=5",
@@ -182,6 +176,12 @@
       "link": "https://www.ruoholahdensanomat.fi/tassa-oli-ennen-suojatie-selkamerenkatu-puhuttaa/",
       "iso": "2026-12-02T13:59:04+00:00",
       "src": "Jätkäsaari Ruoholahti"
+    },
+    {
+      "title": "Mitä voimme oppia toisiltamme? Job shadowing -matka Etelä-Tiroliin",
+      "link": "https://lapinlahdenlahde.fi/artikkelit/mita-voimme-oppia-toisiltamme-job-shadowing-matka-etela-tiroliin/",
+      "iso": "2026-12-01T11:34:09+00:00",
+      "src": "Lapinlahden lähde"
     }
   ]
 }
