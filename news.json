@@ -1,8 +1,32 @@
 {
-  "generated": "2026-12-25T08:34:15.921641+00:00",
+  "generated": "2026-12-25T15:59:34.948972+00:00",
   "count": 30,
-  "failed": 4,
+  "failed": 2,
   "items": [
+    {
+      "title": "Tämä asunnon ostajan kulu nousee: ensi vuoden alusta 106 euroa - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEFXVkRvRkZJLTRFQksyMl9fQlRnb1psWHlEWVNueUVPakRnLXBiMFdvcWlwZFlQSEdoRjZ0aFEyQnRsMHQ3ak9fSFg1Mm1YenNYcEVVNFlhOGh1bDU5TFg2VjExV1VEX3daanA2OE5ENGxJNVVmNHhMS0w0SEM5ckRleVA1aF9FTzIzQl81bjltVWpXa1hvUQ?oc=5",
+      "iso": "2026-12-25T03:20:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Poliisi pysäytti raitiovaunun jouluaattona Jätkäsaaressa – vasaralla riehunut mies otettiin kiinni - Ilta-Sanomat",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxYUR4TVhYeFdGR01aYXlxcDBJQkZtRmFXWldSQWJNQzdYWXZsQXRJWEdvSUxuQ1pueEE3QVY2SFBGNlVKYjUtMmdlUnh0MXM?oc=5",
+      "iso": "2026-12-24T18:30:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Joulurauha pilalla – Pelottava tilanne Helsingissä - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90c2tNN0VXcUFfbGZqOXhNWXprV1BVclZXbkVDZjVlRWhiQWdYRDJTcGowZmJzaTdEbmNfc1FIZUhEQVdDbWkyV3lLZk0wNDVkSW8xUzVlWWlJeEk3VVNGMkxPWVNkTU9kSUJxOVY3UEJRdnpZcTRGV3BYbw?oc=5",
+      "iso": "2026-12-24T16:33:32+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Mies riehui vasaran kanssa – poliisi teki rynnäkön raitiovaunuun - Ilta-Sanomat",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYzhNQlFUb05fUmd4TnZBVWZpdGRZMFZlUmcxSW40S3J3SWVPbU9WbVhQZXlUZVJXT2tSZnhMeEc4Qkw4Q25ORmswbFowb2pUcVE4dHkybi0tUUU1?oc=5",
+      "iso": "2026-12-24T15:31:00+00:00",
+      "src": "Google News"
+    },
     {
       "title": "Kaupunkiluontokeskuksen vuosi – luontohyvinvointia ja yhteisiä kohtaamisia",
       "link": "https://lapinlahdenlahde.fi/uutiset/kaupunkiluontokeskuksen-vuosi-luontohyvinvointia-ja-yhteisia-kohtaamisia/",
@@ -10,10 +34,40 @@
       "src": "Lapinlahden lähde"
     },
     {
+      "title": "Fira uudistaa 70 metriä korkean toimistokiinteistön Helsingin Ruoholahdessa - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOci1aQ29TX1o3UEZ5bEw3Vmw4by1GY3Y3emJ2Y25kTHVJUk9MREFzd1h5VFkta0k3eUxzeTREclgzME1xRGE5TFphd1Z0a2psVXNzUVlGNmtkSDJGUUhOU1plYnItcE0xRXJaYzRfVWtpcTZ3Q0g5SHIyVXNvZS1mSXhEMXpseVlla0lGMDg3Sks4NWVhYTJ6Q3RIdTVxd19UYlFVMFNoREo5Rlg1ZVpfTlNaVnNGaXhPNjdCOWpTSFdyVWlqbGU0RkVTb3VuQTROZ1dwUlktNUtFczBH?oc=5",
+      "iso": "2026-12-21T08:01:40+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Jätkäsaaren siltaremontti valmistuu tammikuussa 2027 - Helsingin kaupunki",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xeDM3UHh6bGFMNnBZXzVpX0FEZ2U1RjM4NnZaWFMzSEkwMkx3X1pzY3R3czZpV0R5SGJ4VHdnUDFMQ0ZqNkMxUF9HVWdzVUJfVlVuaWNVWVdZU01oS2VWVUgxYUktTkI4clRoVWo3QVVsVVpwWDRn?oc=5",
+      "iso": "2026-12-21T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Ruoholahteen ja Salmisaareen tavoitellaan uutta vetovoimaa – palvelut, rannat ja kulkuyhteydet kehittämisen keskiössä",
       "link": "https://www.hel.fi/fi/uutiset/ruoholahteen-ja-salmisaareen-tavoitellaan-uutta-vetovoimaa-palvelut-rannat-ja-kulkuyhteydet",
       "iso": "2026-12-18T10:27:27+00:00",
       "src": "Helsingin kaupunki"
+    },
+    {
+      "title": "Ruoholahteen ja Salmisaareen tavoitellaan uutta vetovoimaa – palvelut, rannat ja kulkuyhteydet kehittämisen keskiössä - Helsingin kaupunki",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelBJZndUSGxUVERfek01Z3JwMXBOY2t4Ny1ldHNyRm5oWGM2eUtYN3JLUFR5TTVzb1FYMzVrbmJfQUpGMEdRM1NTcUNIMnNfTmxjQU9fWlFYcTVCS1Y0cmpaX195ekNwdEV0YWd5cVZiR1dIekZBTnZiNmRWZ2xiWV9Ya2xZNTUybkpUQ2dRUWI3TXZjMkwybFJHN0ZXWkZYQzNqX3o0S3lKd0gyUDFrZzhMdEFfdWFFUk1ZdFFR?oc=5",
+      "iso": "2026-12-18T10:27:27+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Näin SDP:n puolustusvero osuisi keskituloiseen lapsiperheeseen - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFcwVlppNWVPbnpmdGVHWkFxaXFnTWJxaUNNUVo0X21TbXh3UzNFNnBtMnhPMjlfUS1CTXhmQUR2YUh6OUdkZTBXWmJEd01Zdm1FS1VkZnFSek1od2VHMlYxb0gtQXRudm9saHF5SmhMS1BrUmlWcnpuZlpfZjM5LXJyVVA2VkhuX1Fpd2kwOVBoRlg2ckxMWg?oc=5",
+      "iso": "2026-12-18T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Jätkäsaaren siltaremontti valmistuu tammikuussa 2027 - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDluejVRV0hVOW42bTJMa3FBLTBJeTdtVVVfbFZSdFA2X0UtNlN2dzlpamZmSV9nXzAxLWhxQkdhNkx4N3ZWUDFrMUc4RHdiUTV3aFlTTzRHbXBqUE4xX2JTbEUzMndpanpxZW9VcHBPNXdrRVlfaEQ4aGZUTVBmc0FHQ3ltUXFoUE5Vb1FiWWdrMHMyTXlDVnFoWVkwN09LT0VlLXVKRXdOQmQ3M0lVUTd5aWVnMnVTbmlicGF3?oc=5",
+      "iso": "2026-12-16T11:28:42+00:00",
+      "src": "Google News"
     },
     {
       "title": "Ihmisiä Lähteellä: Ulriika Riskilä",
@@ -34,10 +88,22 @@
       "src": "Lapinlahden lähde"
     },
     {
+      "title": "Ikävä välikohtaus keskellä Helsinkiä – Tuntematon mies teki alhaisen teon pienille lapsille - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hazRXc043Unp3cDhQdlktZ3JtR0RhWnlfOFh5NzhtY2JWUy1NSktxcTcyZGJZcVoyRU1Fd1RrTnFhOERtZVpWNTducXIxWTNwc1Ezd0I4MUxqZVIwU0ZuVzFRc2pybUxyNS1DdlpNTlN3M3Bod0xjcVVpSQ?oc=5",
+      "iso": "2026-12-14T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Tupakantumppeja, karkkipapereita ja kummallisia löytöjä – Tarja ja Paula siivoavat Jätkäsaaren katuja",
       "link": "https://www.hel.fi/fi/uutiset/tupakantumppeja-karkkipapereita-ja-kummallisia-loytoja-tarja-ja-paula-siivoavat-jatkasaaren-katuja",
       "iso": "2026-12-11T08:00:44+00:00",
       "src": "Helsingin kaupunki"
+    },
+    {
+      "title": "Katso kuvat ja video | Helsingissä satanut 20 senttiä lunta – tältä myräkkä näyttää Jätkäsaaressa - Helsingin Uutiset",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5ZVFObkEyN1pibXR4aFUxY1FVTUNPdmkwbUpJZ1MtWDlROTAyeHJwM2tqY25EYnpYdGx5eXNidU5xRThHMDVyTFpacGtrZjBrSzdsRU1WbGh6Q1Bkc3c?oc=5",
+      "iso": "2026-12-11T08:00:00+00:00",
+      "src": "Google News"
     },
     {
       "title": "Ministeri Wille Rydman ehdottaa Pro Lapinlahti mielenterveysseura ry:n kohtaavalle mielenterveystyölle 0 € avustusta",
@@ -52,10 +118,22 @@
       "src": "Lapinlahden lähde"
     },
     {
+      "title": "Yllättävä tilanne asuntokaupassa – tällaiseen asuntoon vaihtava voi nyt hyötyä - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnNJOE82N1ZpOC0xSldMQUVPNWtnUEtraWV2N2lMLVJpSXp3X2N2ZEhSVkFQczlrMWZpZjFhb2JtR3Z2YU54Uml2THR2OVk3Q1FBZWFySkVoRFh4NjUxUnRrSXZxN0trUHZDT1hnRHRJUmRQdGxvTERkRmhtZjU5dmNDQmxPZmd0aXBLVnBieFVWMm9OWUVSM0V3OHdEeTdPa2h5UjhubkxPLVlH?oc=5",
+      "iso": "2026-12-07T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Joulu tulee, tule sinä konserttiin!",
       "link": "https://www.konservatorio.fi/uutiset/joulu-tulee-tule-sina-konserttiin/",
       "iso": "2026-12-07T06:00:00+00:00",
       "src": "Helsingin konservatorio"
+    },
+    {
+      "title": "AL: Tällaisen uudiskohteen asunnot viedään käsistä - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0s3U2tESHFHcmpMQXpNVmt2MUdySzlxczlINTYwTEE4VlhvaFNxQ3AxQjhOMV9BZGhWU2NYaEY4M3RRTjZpX2puV2J5UHVDaHRIeXlMMjZRcEZFQTZFSUxNR25OeFdlY0RlWjJaaXRVVEFCeEVlQnlqdWFQcjVHc2otNENndGpf?oc=5",
+      "iso": "2026-12-03T08:00:00+00:00",
+      "src": "Google News"
     },
     {
       "title": "Mitä voimme oppia toisiltamme? Job shadowing -matka Etelä-Tiroliin",
@@ -76,112 +154,34 @@
       "src": "Kaupunginosat.fi"
     },
     {
-      "title": "Pääkonttorista neuvotellaan suljettujen ovien takana: Lapinlahden alue ansaitsee avointa yhteissuunnittelua",
-      "link": "https://lapinlahdenlahde.fi/uutiset/paakonttorista-neuvotellaan-suljettujen-ovien-takana-lapinlahden-alue-ansaitsee-avointa-yhteissuunnittelua/",
-      "iso": "2026-11-22T12:20:48+00:00",
-      "src": "Lapinlahden lähde"
+      "title": "Kiistelty terveysasema jatkaa yksityisen pyörittämänä - Helsingin Uutiset",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NGp6aWxIVjkyMmVJSmlFSTJmUjhxSlVsX3ItbXZmZFdWTzlINERtSDVadnkwVldaMDJ3ZUFBT3dZMkVQMGtaeGxJd0tKYmZkaVdITDlWVUVnOUJZLW5zVQ?oc=5",
+      "iso": "2026-11-25T08:00:00+00:00",
+      "src": "Google News"
     },
     {
-      "title": "Ihmisiä Lähteellä: Niina Into",
-      "link": "https://lapinlahdenlahde.fi/ihmisia-lahteella/ihmisia-lahteella-niina-into/",
-      "iso": "2026-11-21T14:36:48+00:00",
-      "src": "Lapinlahden lähde"
+      "title": "Terveysaseman ulkoistamiselle jatkoa Helsingissä - Lääkärilehti",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0lSYXl3N1p2dlpmbTlfMGtVNjRjRWFBbG5zbWNRVzlpdVZGeXA4WDlTTVVQbkFRa2NFOFJCS2JqQjJJcDJQR3pMMWV0am12c0hMZWVHM3FSRV9oS19Sb245SG1admxtbjRoQm5NcElsUEYzeDBzQUxneU4zVW0xdkJ4eEtsME01T1FfOFRjOEgtUWFZcER0TnJKXzlYT0FqRU5qaGh3RUxZNGJnTXg0NDZpcHVqa04xSU52eVAyc0E?oc=5",
+      "iso": "2026-11-25T08:00:00+00:00",
+      "src": "Google News"
     },
     {
-      "title": "”Viikoittainen tietoinen hetki luonnossa teki todella hyvää” – osallistujien kokemuksia Pro Lapinlahti mielenterveysseuran kurssista",
-      "link": "https://lapinlahdenlahde.fi/artikkelit/viikoittainen-tietoinen-hetki-luonnossa-teki-todella-hyvaa-osallistujien-kokemuksia-pro-lapinlahden-kesakurssista/",
-      "iso": "2026-11-20T06:59:14+00:00",
-      "src": "Lapinlahden lähde"
+      "title": "TE: Monet suomalaiset lähikauppiaat ovat miljonäärejä - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFnbXZNQXNhaURSRko1dGV6VWFoWHIzejhlckNJNUVFR1ppUndVUnlTc2JsSkhqc3F0MFRoV1hnSUl1bFpKY2kxeExuMVR1VDZ3UzdUbXlYX3Z6a2xScldUSzZXZHRfaXNFdE5TREJCbzZqdnZPQXhVZDdhN1FNNEdHeG9GdkFmd2l3MQ?oc=5",
+      "iso": "2026-11-25T08:00:00+00:00",
+      "src": "Google News"
     },
     {
-      "title": "Jätkäsaaren Pysäköinnin asiakastiedote",
-      "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469678",
-      "iso": "2026-11-19T14:30:00+00:00",
-      "src": "Jätkäsaaren pysäköinti"
+      "title": "Ruoholahden terveysaseman pyörittämistä jatketaan ulkoistettuna - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wSjctZHpwTWJzc0RDamROMmZwYjB3U0s4MjZRQ0VJaDhqOEx1Qy1nYzB2OFIxUWo1bFUzVXpSVTFtdw?oc=5",
+      "iso": "2026-11-24T08:00:00+00:00",
+      "src": "Google News"
     },
     {
-      "title": "Ihmisiä Lähteellä: Pekka Järvilehto",
-      "link": "https://lapinlahdenlahde.fi/ihmisia-lahteella/ihmisia-lahteella-pekka-jarvilehto/",
-      "iso": "2026-11-19T09:24:28+00:00",
-      "src": "Lapinlahden lähde"
-    },
-    {
-      "title": "Jätkäsaari-seuran syyskokouksen päätöksiä",
-      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-seuran-syyskokouksen-paatoksia/",
-      "iso": "2026-11-18T17:42:58+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Jätkäsaari-seuran hallitus 2027",
-      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-seuran-hallitus-2027/",
-      "iso": "2026-11-18T07:41:24+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Näin Länsisatama uudistuu lähitulevaisuudessa",
-      "link": "https://kaupunginosat.fi/jatkasaari/nain-lansisatama-uudistuu-lahitulevaisuudessa/",
-      "iso": "2026-11-17T14:23:37+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Lapinlahden tulevien ratkaisujen valmistelu jatkuu vuoropuhelussa alueen toimijoiden kanssa",
-      "link": "https://www.hel.fi/fi/uutiset/lapinlahden-tulevien-ratkaisujen-valmistelu-jatkuu-vuoropuhelussa-alueen-toimijoiden-kanssa",
-      "iso": "2026-11-17T12:00:11+00:00",
-      "src": "Helsingin kaupunki"
-    },
-    {
-      "title": "Jätkäsaari on hyvän tuulen saari, jossa parasta ovat merellisyys, puistot ja ihmiset",
-      "link": "https://kaupunginosat.fi/jatkasaari/jatkasaari-on-hyvan-tuulen-saari-jossa-parasta-ovat-merellisyys-puistot-ja-ihmiset/",
-      "iso": "2026-11-16T16:20:00+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Jätkäsaaren Pysäköinnin asiakastiedote",
-      "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469674",
-      "iso": "2026-11-16T13:51:10+00:00",
-      "src": "Jätkäsaaren pysäköinti"
-    },
-    {
-      "title": "Tervetuloa Jätkäsaari-seuran syyskokoukseen maanantaina 16.11.2026 klo 18",
-      "link": "https://kaupunginosat.fi/jatkasaari/tervetuloa-jatkasaari-seuran-syyskokoukseen-maanantaina-16-11-2026-klo-18/",
-      "iso": "2026-11-12T07:32:18+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Saukonpaadenrannan toimistorakennuksia koskevaan varaukseen ei ole vielä haettu jatkoaikaa",
-      "link": "https://kaupunginosat.fi/jatkasaari/saukonpaadenrannan-toimistorakennuksia-koskevaan-varaukseen-ei-ole-viela-haettu-jatkoaikaa/",
-      "iso": "2026-11-12T07:30:24+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Naapurustoglögit 2.12.2026 yli 65-vuotiaille",
-      "link": "https://kaupunginosat.fi/jatkasaari/naapurustoglogit-2-12-2026-yli-65-vuotiaille/",
-      "iso": "2026-11-11T09:16:00+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Ilman vapaaehtoisia ei olisi Lapinlahtea",
-      "link": "https://lapinlahdenlahde.fi/artikkelit/ilman-vapaaehtoisia-ei-olisi-lapinlahtea/",
-      "iso": "2026-11-10T16:34:53+00:00",
-      "src": "Lapinlahden lähde"
-    },
-    {
-      "title": "Vielä on syksyä jäljellä, samoin syyskonsertteja!",
-      "link": "https://www.konservatorio.fi/uutiset/viela-on-syksya-jaljella-samoin-syyskonsertteja/",
-      "iso": "2026-11-09T06:00:00+00:00",
-      "src": "Helsingin konservatorio"
-    },
-    {
-      "title": "Jätkäsaaren Pysäköinnin asiakastiedote",
-      "link": "https://mailchi.mp/jatkasaarenpysakointi/17469197-17469511",
-      "iso": "2026-11-08T14:30:00+00:00",
-      "src": "Jätkäsaaren pysäköinti"
-    },
-    {
-      "title": "Tervetuloa tuhatpäiseen Muuri-ihmisketjuun Lapinlahden puolesta 14.11.2026",
-      "link": "https://lapinlahdenlahde.fi/uutiset/tervetuloa-muuri-ihmisketjuun-lapinlahden-puolesta-14-11-2026/",
-      "iso": "2026-11-08T13:13:37+00:00",
-      "src": "Lapinlahden lähde"
+      "title": "Terveys | Terveysjätti saa todennäköisesti jatkaa terveysaseman pyörittämistä Helsingin Ruoholahdessa - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZGd2bXlMMU5hbGxZaU9mV3FsNmxQa1VVV21VaXJjZVlaZjRLY1BqT2RvSkhuZFoyajlFQ05PbWR2ME50Y1FvOFlySl9ZY1lFbmY3M0xPVnBRenpSVEE?oc=5",
+      "iso": "2026-11-24T08:00:00+00:00",
+      "src": "Google News"
     }
   ]
 }
