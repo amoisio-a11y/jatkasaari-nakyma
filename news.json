@@ -1,20 +1,8 @@
 {
-  "generated": "2026-12-24T21:36:46.389972+00:00",
+  "generated": "2026-12-25T01:51:05.931933+00:00",
   "count": 30,
-  "failed": 0,
+  "failed": 1,
   "items": [
-    {
-      "title": "Poliisi pysäytti raitiovaunun jouluaattona Jätkäsaaressa – vasaralla riehunut mies otettiin kiinni - Ilta-Sanomat",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxYUR4TVhYeFdGR01aYXlxcDBJQkZtRmFXWldSQWJNQzdYWXZsQXRJWEdvSUxuQ1pueEE3QVY2SFBGNlVKYjUtMmdlUnh0MXM?oc=5",
-      "iso": "2026-12-24T18:30:00+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "Joulurauha pilalla – Pelottava tilanne Helsingissä - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90c2tNN0VXcUFfbGZqOXhNWXprV1BVclZXbkVDZjVlRWhiQWdYRDJTcGowZmJzaTdEbmNfc1FIZUhEQVdDbWkyV3lLZk0wNDVkSW8xUzVlWWlJeEk3VVNGMkxPWVNkTU9kSUJxOVY3UEJRdnpZcTRGV3BYbw?oc=5",
-      "iso": "2026-12-24T16:33:32+00:00",
-      "src": "Google News"
-    },
     {
       "title": "Ruoholahden korkein rakennus remonttiin - Helsingin Uutiset",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTGlPekpZUF8xVGY0YlZ5eUlGbGlxdTg4T09hclpxd3ZiUlcyV1dwY3NhRGQ3TUhQcERJR0ZadTl1RENQa2doclYtZExfbldfNFlSektEQkFyamFGOGJtbVRn?oc=5",
@@ -31,12 +19,6 @@
       "title": "Fira uudistaa 70 metriä korkean toimistokiinteistön Helsingin Ruoholahdessa - STT Info",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOci1aQ29TX1o3UEZ5bEw3Vmw4by1GY3Y3emJ2Y25kTHVJUk9MREFzd1h5VFkta0k3eUxzeTREclgzME1xRGE5TFphd1Z0a2psVXNzUVlGNmtkSDJGUUhOU1plYnItcE0xRXJaYzRfVWtpcTZ3Q0g5SHIyVXNvZS1mSXhEMXpseVlla0lGMDg3Sks4NWVhYTJ6Q3RIdTVxd19UYlFVMFNoREo5Rlg1ZVpfTlNaVnNGaXhPNjdCOWpTSFdyVWlqbGU0RkVTb3VuQTROZ1dwUlktNUtFczBH?oc=5",
       "iso": "2026-12-21T08:01:40+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "Jätkäsaaren siltaremontti valmistuu tammikuussa 2027 - Helsingin kaupunki",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xeDM3UHh6bGFMNnBZXzVpX0FEZ2U1RjM4NnZaWFMzSEkwMkx3X1pzY3R3czZpV0R5SGJ4VHdnUDFMQ0ZqNkMxUF9HVWdzVUJfVlVuaWNVWVdZU01oS2VWVUgxYUktTkI4clRoVWo3QVVsVVpwWDRn?oc=5",
-      "iso": "2026-12-21T08:00:00+00:00",
       "src": "Google News"
     },
     {
@@ -76,12 +58,6 @@
       "src": "Rööri"
     },
     {
-      "title": "Jätkäsaaren siltaremontti valmistuu tammikuussa 2027 - STT Info",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDluejVRV0hVOW42bTJMa3FBLTBJeTdtVVVfbFZSdFA2X0UtNlN2dzlpamZmSV9nXzAxLWhxQkdhNkx4N3ZWUDFrMUc4RHdiUTV3aFlTTzRHbXBqUE4xX2JTbEUzMndpanpxZW9VcHBPNXdrRVlfaEQ4aGZUTVBmc0FHQ3ltUXFoUE5Vb1FiWWdrMHMyTXlDVnFoWVkwN09LT0VlLXVKRXdOQmQ3M0lVUTd5aWVnMnVTbmlicGF3?oc=5",
-      "iso": "2026-12-16T11:28:42+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Liikekohtaiset poikkeusaukioloajat",
       "link": "https://korttelikeskusruohis.fi/liikekohtaiset-poikkeusaukioloajat/",
       "iso": "2026-12-16T07:45:35+00:00",
@@ -106,22 +82,10 @@
       "src": "Lapinlahden lähde"
     },
     {
-      "title": "Ikävä välikohtaus keskellä Helsinkiä – Tuntematon mies teki alhaisen teon pienille lapsille - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hazRXc043Unp3cDhQdlktZ3JtR0RhWnlfOFh5NzhtY2JWUy1NSktxcTcyZGJZcVoyRU1Fd1RrTnFhOERtZVpWNTducXIxWTNwc1Ezd0I4MUxqZVIwU0ZuVzFRc2pybUxyNS1DdlpNTlN3M3Bod0xjcVVpSQ?oc=5",
-      "iso": "2026-12-14T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Tupakantumppeja, karkkipapereita ja kummallisia löytöjä – Tarja ja Paula siivoavat Jätkäsaaren katuja",
       "link": "https://www.hel.fi/fi/uutiset/tupakantumppeja-karkkipapereita-ja-kummallisia-loytoja-tarja-ja-paula-siivoavat-jatkasaaren-katuja",
       "iso": "2026-12-11T08:00:44+00:00",
       "src": "Helsingin kaupunki"
-    },
-    {
-      "title": "Katso kuvat ja video | Helsingissä satanut 20 senttiä lunta – tältä myräkkä näyttää Jätkäsaaressa - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5ZVFObkEyN1pibXR4aFUxY1FVTUNPdmkwbUpJZ1MtWDlROTAyeHJwM2tqY25EYnpYdGx5eXNidU5xRThHMDVyTFpacGtrZjBrSzdsRU1WbGh6Q1Bkc3c?oc=5",
-      "iso": "2026-12-11T08:00:00+00:00",
-      "src": "Google News"
     },
     {
       "title": "Ministeri Wille Rydman ehdottaa Pro Lapinlahti mielenterveysseura ry:n kohtaavalle mielenterveystyölle 0 € avustusta",
@@ -140,12 +104,6 @@
       "link": "https://www.ruoholahdensanomat.fi/kustannusyhtio-sanatakomolta-kirjalahjoitus-jatkasaaren-ja-ruoholahden-ylakoululaisille/",
       "iso": "2026-12-09T03:33:44+00:00",
       "src": "Jätkäsaari Ruoholahti"
-    },
-    {
-      "title": "Yllättävä tilanne asuntokaupassa – tällaiseen asuntoon vaihtava voi nyt hyötyä - Verkkouutiset",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnNJOE82N1ZpOC0xSldMQUVPNWtnUEtraWV2N2lMLVJpSXp3X2N2ZEhSVkFQczlrMWZpZjFhb2JtR3Z2YU54Uml2THR2OVk3Q1FBZWFySkVoRFh4NjUxUnRrSXZxN0trUHZDT1hnRHRJUmRQdGxvTERkRmhtZjU5dmNDQmxPZmd0aXBLVnBieFVWMm9OWUVSM0V3OHdEeTdPa2h5UjhubkxPLVlH?oc=5",
-      "iso": "2026-12-07T08:00:00+00:00",
-      "src": "Google News"
     },
     {
       "title": "Joulu tulee, tule sinä konserttiin!",
@@ -182,6 +140,48 @@
       "link": "https://korttelikeskusruohis.fi/joulun-tunnelmaa-ruohiksessa-la-12-12/",
       "iso": "2026-12-03T08:22:04+00:00",
       "src": "Korttelikeskus Ruohis"
+    },
+    {
+      "title": "Joulukuusi myynti Ruohiksessa!",
+      "link": "https://korttelikeskusruohis.fi/joulukuusi-myynti-ruohiksessa/",
+      "iso": "2026-12-03T08:21:00+00:00",
+      "src": "Korttelikeskus Ruohis"
+    },
+    {
+      "title": "Tässä oli ennen suojatie – Selkämerenkatu puhuttaa",
+      "link": "https://www.ruoholahdensanomat.fi/tassa-oli-ennen-suojatie-selkamerenkatu-puhuttaa/",
+      "iso": "2026-12-02T13:59:04+00:00",
+      "src": "Jätkäsaari Ruoholahti"
+    },
+    {
+      "title": "Mitä voimme oppia toisiltamme? Job shadowing -matka Etelä-Tiroliin",
+      "link": "https://lapinlahdenlahde.fi/artikkelit/mita-voimme-oppia-toisiltamme-job-shadowing-matka-etela-tiroliin/",
+      "iso": "2026-12-01T11:34:09+00:00",
+      "src": "Lapinlahden lähde"
+    },
+    {
+      "title": "Itsenäisyyspäivän uinti- ja laulutapahtuma 6.12.2026 klo 11 Saukonpaadenrannassa",
+      "link": "https://kaupunginosat.fi/jatkasaari/itsenaisyyspaivan-uinti-ja-laulutapahtuma-jatkasaaressa-6-12-2026-klo-11-saukonpaadenrannassa/",
+      "iso": "2026-11-30T13:50:03+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Ideoita Tanskasta – videoblogi",
+      "link": "https://kaupunginosat.fi/jatkasaari/ideoita-tanskasta-videoblogi/",
+      "iso": "2026-11-28T14:05:23+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Päiväkoti Ruoholahden lastentalo juhlii 30-vuotista taivaltaan",
+      "link": "https://www.ruoholahdensanomat.fi/paivakoti-ruoholahden-lastentalo-juhlii-30-vuotista-taivaltaan/",
+      "iso": "2026-11-26T15:05:41+00:00",
+      "src": "Jätkäsaari Ruoholahti"
+    },
+    {
+      "title": "Terveysaseman ulkoistamiselle jatkoa Helsingissä - Lääkärilehti",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0lSYXl3N1p2dlpmbTlfMGtVNjRjRWFBbG5zbWNRVzlpdVZGeXA4WDlTTVVQbkFRa2NFOFJCS2JqQjJJcDJQR3pMMWV0am12c0hMZWVHM3FSRV9oS19Sb245SG1admxtbjRoQm5NcElsUEYzeDBzQUxneU4zVW0xdkJ4eEtsME01T1FfOFRjOEgtUWFZcER0TnJKXzlYT0FqRU5qaGh3RUxZNGJnTXg0NDZpcHVqa04xSU52eVAyc0E?oc=5",
+      "iso": "2026-11-25T08:00:00+00:00",
+      "src": "Google News"
     }
   ]
 }
