@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T21:39:50.046749+00:00",
+  "generated": "2026-12-29T04:01:11.205573+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -118,12 +118,6 @@
       "src": "Lapinlahden lähde"
     },
     {
-      "title": "Ikävä välikohtaus keskellä Helsinkiä – Tuntematon mies teki alhaisen teon pienille lapsille - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hazRXc043Unp3cDhQdlktZ3JtR0RhWnlfOFh5NzhtY2JWUy1NSktxcTcyZGJZcVoyRU1Fd1RrTnFhOERtZVpWNTducXIxWTNwc1Ezd0I4MUxqZVIwU0ZuVzFRc2pybUxyNS1DdlpNTlN3M3Bod0xjcVVpSQ?oc=5",
-      "iso": "2026-12-14T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Tupakantumppeja, karkkipapereita ja kummallisia löytöjä – Tarja ja Paula siivoavat Jätkäsaaren katuja",
       "link": "https://www.hel.fi/fi/uutiset/tupakantumppeja-karkkipapereita-ja-kummallisia-loytoja-tarja-ja-paula-siivoavat-jatkasaaren-katuja",
       "iso": "2026-12-11T08:00:44+00:00",
@@ -182,6 +176,12 @@
       "link": "https://jatkasaarenroori.fi/2026/12/03/vanhojen-joulukuusten-kerays-joulun-jalkeen-tammikuussa-2027/",
       "iso": "2026-12-03T10:53:23+00:00",
       "src": "Rööri"
+    },
+    {
+      "title": "Joulun tunnelmaa Ruohiksessa la 12.12.",
+      "link": "https://korttelikeskusruohis.fi/joulun-tunnelmaa-ruohiksessa-la-12-12/",
+      "iso": "2026-12-03T08:22:04+00:00",
+      "src": "Korttelikeskus Ruohis"
     }
   ]
 }
