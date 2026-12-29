@@ -1,13 +1,25 @@
 {
-  "generated": "2026-12-29T04:01:11.205573+00:00",
+  "generated": "2026-12-29T12:30:47.868471+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Vuodenajat vaihtuvat jätkäsaarelaisen taloyhtiön taideteoksessa",
+      "link": "https://www.ruoholahdensanomat.fi/vuodenajat-vaihtuvat-jatkasaarelaisen-taloyhtion-taideteoksessa/",
+      "iso": "2026-12-29T08:02:47+00:00",
+      "src": "Jätkäsaari Ruoholahti"
+    },
     {
       "title": "Hietasaarenkujan Rööri-jätekontti muuttaa tammikuussa",
       "link": "https://jatkasaarenroori.fi/2026/12/28/hietasaarenkujan-roori-jatekontti-muuttaa-tammikuussa/",
       "iso": "2026-12-28T07:28:30+00:00",
       "src": "Rööri"
+    },
+    {
+      "title": "Autoilija ajoi kuoppaan Ruoholahdessa – vaati korvauksia kaupungilta - Helsingin Uutiset",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tY2xiNDRFcnhpakg3ZkxEbnljbmsweU0ydDV3RjFCdHZxTTlUS1ZFZFpXdlYwdXBHVFc3aUlLd1RfTXlUbGIyTjU1b2RGQ3YtY3psNDZaT3pWaVBYeTNHTUFR?oc=5",
+      "iso": "2026-12-28T05:45:00+00:00",
+      "src": "Google News"
     },
     {
       "title": "Tämä asunnon ostajan kulu nousee: ensi vuoden alusta 106 euroa - Verkkouutiset",
@@ -170,18 +182,6 @@
       "link": "https://jatkasaarenroori.fi/2026/12/03/joulunajan-jatteiden-lajittelu-4/",
       "iso": "2026-12-03T10:54:25+00:00",
       "src": "Rööri"
-    },
-    {
-      "title": "Vanhojen joulukuusten keräys joulun jälkeen tammikuussa 2027",
-      "link": "https://jatkasaarenroori.fi/2026/12/03/vanhojen-joulukuusten-kerays-joulun-jalkeen-tammikuussa-2027/",
-      "iso": "2026-12-03T10:53:23+00:00",
-      "src": "Rööri"
-    },
-    {
-      "title": "Joulun tunnelmaa Ruohiksessa la 12.12.",
-      "link": "https://korttelikeskusruohis.fi/joulun-tunnelmaa-ruohiksessa-la-12-12/",
-      "iso": "2026-12-03T08:22:04+00:00",
-      "src": "Korttelikeskus Ruohis"
     }
   ]
 }
