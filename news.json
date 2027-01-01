@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:48:20.016641+00:00",
+  "generated": "2027-01-01T12:09:44.326356+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -46,12 +46,6 @@
       "src": "Google News"
     },
     {
-      "title": "Poliisi pysäytti raitiovaunun jouluaattona Jätkäsaaressa – vasaralla riehunut mies otettiin kiinni - Ilta-Sanomat",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxYUR4TVhYeFdGR01aYXlxcDBJQkZtRmFXWldSQWJNQzdYWXZsQXRJWEdvSUxuQ1pueEE3QVY2SFBGNlVKYjUtMmdlUnh0MXM?oc=5",
-      "iso": "2026-12-24T18:30:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Joulurauha pilalla – Pelottava tilanne Helsingissä - Iltalehti",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90c2tNN0VXcUFfbGZqOXhNWXprV1BVclZXbkVDZjVlRWhiQWdYRDJTcGowZmJzaTdEbmNfc1FIZUhEQVdDbWkyV3lLZk0wNDVkSW8xUzVlWWlJeEk3VVNGMkxPWVNkTU9kSUJxOVY3UEJRdnpZcTRGV3BYbw?oc=5",
       "iso": "2026-12-24T16:33:32+00:00",
@@ -61,6 +55,12 @@
       "title": "Mies riehui vasaran kanssa – poliisi teki rynnäkön raitiovaunuun - Ilta-Sanomat",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYzhNQlFUb05fUmd4TnZBVWZpdGRZMFZlUmcxSW40S3J3SWVPbU9WbVhQZXlUZVJXT2tSZnhMeEc4Qkw4Q25ORmswbFowb2pUcVE4dHkybi0tUUU1?oc=5",
       "iso": "2026-12-24T15:31:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Poliisi pysäytti raitiovaunun jouluaattona Jätkäsaaressa – vasaralla riehunut mies otettiin kiinni - Ilta-Sanomat",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxYUR4TVhYeFdGR01aYXlxcDBJQkZtRmFXWldSQWJNQzdYWXZsQXRJWEdvSUxuQ1pueEE3QVY2SFBGNlVKYjUtMmdlUnh0MXM?oc=5",
+      "iso": "2026-12-24T08:00:00+00:00",
       "src": "Google News"
     },
     {
