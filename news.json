@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:04:05.671399+00:00",
+  "generated": "2027-01-02T07:44:18.133780+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -34,27 +34,21 @@
       "src": "Rööri"
     },
     {
-      "title": "Autoilija ajoi kuoppaan Ruoholahdessa – vaati korvauksia kaupungilta - Helsingin Uutiset",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tY2xiNDRFcnhpakg3ZkxEbnljbmsweU0ydDV3RjFCdHZxTTlUS1ZFZFpXdlYwdXBHVFc3aUlLd1RfTXlUbGIyTjU1b2RGQ3YtY3psNDZaT3pWaVBYeTNHTUFR?oc=5",
-      "iso": "2026-12-28T05:45:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Tämä asunnon ostajan kulu nousee: ensi vuoden alusta 106 euroa - Verkkouutiset",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEFXVkRvRkZJLTRFQksyMl9fQlRnb1psWHlEWVNueUVPakRnLXBiMFdvcWlwZFlQSEdoRjZ0aFEyQnRsMHQ3ak9fSFg1Mm1YenNYcEVVNFlhOGh1bDU5TFg2VjExV1VEX3daanA2OE5ENGxJNVVmNHhMS0w0SEM5ckRleVA1aF9FTzIzQl81bjltVWpXa1hvUQ?oc=5",
       "iso": "2026-12-26T04:40:29+00:00",
       "src": "Google News"
     },
     {
-      "title": "Joulurauha pilalla – Pelottava tilanne Helsingissä - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90c2tNN0VXcUFfbGZqOXhNWXprV1BVclZXbkVDZjVlRWhiQWdYRDJTcGowZmJzaTdEbmNfc1FIZUhEQVdDbWkyV3lLZk0wNDVkSW8xUzVlWWlJeEk3VVNGMkxPWVNkTU9kSUJxOVY3UEJRdnpZcTRGV3BYbw?oc=5",
-      "iso": "2026-12-24T16:33:32+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Mies riehui vasaran kanssa – poliisi teki rynnäkön raitiovaunuun - Ilta-Sanomat",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYzhNQlFUb05fUmd4TnZBVWZpdGRZMFZlUmcxSW40S3J3SWVPbU9WbVhQZXlUZVJXT2tSZnhMeEc4Qkw4Q25ORmswbFowb2pUcVE4dHkybi0tUUU1?oc=5",
       "iso": "2026-12-24T15:31:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Joulurauha pilalla – Pelottava tilanne Helsingissä - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90c2tNN0VXcUFfbGZqOXhNWXprV1BVclZXbkVDZjVlRWhiQWdYRDJTcGowZmJzaTdEbmNfc1FIZUhEQVdDbWkyV3lLZk0wNDVkSW8xUzVlWWlJeEk3VVNGMkxPWVNkTU9kSUJxOVY3UEJRdnpZcTRGV3BYbw?oc=5",
+      "iso": "2026-12-24T08:00:00+00:00",
       "src": "Google News"
     },
     {
@@ -182,6 +176,12 @@
       "link": "https://www.ruoholahdensanomat.fi/kustannusyhtio-sanatakomolta-kirjalahjoitus-jatkasaaren-ja-ruoholahden-ylakoululaisille/",
       "iso": "2026-12-09T03:33:44+00:00",
       "src": "Jätkäsaari Ruoholahti"
+    },
+    {
+      "title": "Joulu tulee, tule sinä konserttiin!",
+      "link": "https://www.konservatorio.fi/uutiset/joulu-tulee-tule-sina-konserttiin/",
+      "iso": "2026-12-07T06:00:00+00:00",
+      "src": "Helsingin konservatorio"
     }
   ]
 }
